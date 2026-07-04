@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>JavaScript UI Portfolio</title>
+	<link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+	<!-- =====================
+		Header
+	====================== -->
+	<header class="header fade">
+		<div class="logo">
+			<a href="/">JS UI SITE</a>
+		</div>
+
+		<nav class="nav" id="js-nav">
+			<ul class="list-group">
+				<li class="list"><a href="#slider">Slider</a></li>
+				<li class="list"><a href="#filter">Filter</a></li>
+				<li class="list"><a href="#tabs">Tabs</a></li>
+				<li class="list"><a href="#accordion">Accordion</a></li>
+				<li class="list"><a href="#contact">Contact</a></li>
+			</ul>
+		</nav>
+
+		<button class="hamburger" id="js-hamburger">
+			<span></span>
+			<span></span>
+			<span></span>
+		</button>
+	</header>
+
+	<main>
+
+		<!-- =====================
+			Slider
+		====================== -->
+		<section class="slider fade" id="slider">
+			<ul>
+				<li class="active">
+					<h1>SHUN Portfolio</h1>
+					<p>Vanilla JS Practice Site</p>
+				</li>
+				<li>
+					<h1>UI Setup for Website</h1>
+					<p>Use JavaScript</p>
+				</li>
+				<li>
+					<h1>This is Hero Slider</h1>
+					<p>Vanilla JS</p>
+				</li>
+			</ul>
+		</section>
+	
+	
+		<!-- =====================
+			Filter + Modal
+		====================== -->
+		<section class="filter fade" id="filter">
+	
+			<h2>Filter + Modal</h2>
+	
+			<!-- Filter -->
+			<div class="filter-buttons">
+				<button class="filter-btn active" data-filter="all">All</button>
+				<button class="filter-btn" data-filter="filter1">Filter1</button>
+				<button class="filter-btn" data-filter="filter2">Filter2</button>
+			</div>
+	
+			<!-- Items -->
+			<div class="filter-grid">
+	
+				<div class="item" data-category="filter1">
+					<div class="thumb open-modal">
+						<img src="./assets/img/sample_blue.png" alt="">
+						<h2>アイテム1</h2>
+						<p>Filter1カテゴリーの作品です。</p>
+					</div>
+				</div>
+	
+				<div class="item" data-category="filter2">
+					<div class="thumb open-modal">
+						<img src="./assets/img/sample_blue.png" alt="">
+						<h2>アイテム2</h2>
+						<p>Filter2カテゴリーの作品です。</p>
+					</div>
+				</div>
+	
+				<div class="item" data-category="filter1">
+					<div class="thumb open-modal">
+						<img src="./assets/img/sample_blue.png" alt="">
+						<h2>アイテム3</h2>
+						<p>Filter1カテゴリーの作品です。</p>
+					</div>
+				</div>
+	
+			</div>
+
+			<!-- Modal -->
+			<div class="modal" id="js-modal">
+				<div class="modal-inner">
+					<button class="close" id="js-close">×</button>
+					<img id="modal-image" src="" alt="">
+					<h3 id="modal-title"></h3>
+					<p id="modal-text"></p>
+				</div>
+			</div>
+	
+		</section>
+	
+	
+		<!-- =====================
+			Tab Section
+		====================== -->
+		<section class="tabs fade" id="tabs">
+	
+			<h2>Tabs</h2>
+	
+			<div class="tab-buttons">
+				<button class="tab-btn active" data-target="tab1">Tab1</button>
+				<button class="tab-btn" data-target="tab2">Tab2</button>
+				<button class="tab-btn" data-target="tab3">Tab3</button>
+			</div>
+	
+			<div class="tab-contents">
+	
+				<div class="tab-content active" id="tab1">
+					<img src="./assets/img/sample_red.png" alt="">
+					<p>タブ1の説明文です。</p>
+				</div>
+	
+				<div class="tab-content" id="tab2">
+					<img src="./assets/img/sample_red.png" alt="">
+					<p>タブ2の説明文です。</p>
+				</div>
+	
+				<div class="tab-content" id="tab3">
+					<img src="./assets/img/sample_red.png" alt="">
+					<p>タブ3の説明文です。</p>
+				</div>
+	
+			</div>
+	
+		</section>
+	
+	
+		<!-- =====================
+			Accordion
+		====================== -->
+		<section class="accordion fade" id="accordion">
+	
+			<h2>Accordion</h2>
+	
+			<div class="accordion-list">
+				<dl>
+					<dt>Q1. これは何のサイト？</dt>
+					<dd>Vanilla JSを用いた、LPやコーポレートサイトにおける主要UIのデモサイトです。</dd>
+				</dl>
+	
+				<dl>
+					<dt>Q2. 技術は？</dt>
+					<dd>HTML / SCSS / Vanilla JSで作成しています。</dd>
+				</dl>
+	
+				<dl>
+					<dt>Q3. jQueryは使ってる？</dt>
+					<dd>今回は使用しておりません。</dd>
+				</dl>
+			</div>
+	
+		</section>
+	
+	
+		<!-- =====================
+			Contact（Form）
+		====================== -->
+		<section class="contact fade" id="contact">
+	
+			<h2>Contact</h2>
+
+			<form id="contactForm" novalidate>
+
+				<div class="form-group">
+					<input
+						type="text"
+						id="name"
+						class="input"
+						placeholder="Name">
+					<p class="error-message"></p>
+				</div>
+
+				<div class="form-group">
+					<input
+						type="email"
+						id="email"
+						class="input"
+						placeholder="Email">
+					<p class="error-message"></p>
+				</div>
+
+				<div class="form-group">
+					<textarea
+						id="message"
+						class="textarea"
+						placeholder="Message"></textarea>
+					<p class="error-message"></p>
+				</div>
+
+				<button class="submit">
+					送信する
+				</button>
+
+			</form>
+
+		</section>
+
+	</main>
+
+	<footer class="footer fade">
+		<small>&copy; JavaScript UI Portfolio.</small>
+		<!-- =====================
+			Page Top
+		====================== -->
+		<button class="page-top" id="js-top">TOP</button>
+	</footer>
+
+	<script src="./assets/js/script.js"></script>
+</body>
+</html>
